@@ -1095,3 +1095,37 @@ nav a{
     }
 
 }
+
+/* Collected – Blythe shorts */
+.shorts-collection{max-width:1100px;margin:0 auto;padding:32px 24px 56px;}
+.shorts-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:28px;padding-bottom:18px;border-bottom:1px solid #d9d5cf;flex-wrap:wrap}
+.shorts-heading h2{font-size:clamp(28px,4vw,40px);line-height:1.2;margin:6px 0 8px}.shorts-heading p{color:var(--text-light);line-height:1.6}
+.shorts-heading a{color:var(--text);font-size:15px;text-decoration:none;border-bottom:2px solid var(--red);padding-bottom:4px;white-space:nowrap}
+.shorts-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 22px}
+.shorts-card{min-width:0}.shorts-photo{display:flex;align-items:center;justify-content:center;aspect-ratio:1;margin-bottom:14px;background:#efede9;overflow:hidden}.shorts-photo img{display:block;width:100%;height:100%;object-fit:contain}
+.shorts-placeholder{font-size:14px;color:#777}.shorts-card-meta{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}.shorts-card-meta h3{font-size:17px;margin:0;line-height:1.4}
+.shorts-status{font-size:13px;font-weight:500;color:#536a54}.shorts-status.sold,.shorts-status.unavailable{color:#777}.shorts-sku{font-size:12px;color:#767676;margin:5px 0}.shorts-price{font-weight:500;font-size:15px;margin-top:5px}
+@media(max-width:900px){.shorts-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 18px}}
+@media(max-width:600px){.shorts-collection{padding:24px 16px 40px}.shorts-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}.shorts-heading{gap:12px}.shorts-card-meta h3{font-size:15px}.shorts-status{font-size:12px}.shorts-sku{overflow-wrap:anywhere}}
+
+/* Keep the complete garment visible in the shared Piece cards. */
+.blythe-shorts-section .piece-card-image img{object-fit:contain;background:#efede9;}
+
+/* Collected – Blythe and BJD 1/6 editorial category cover */
+.piece-card-image .collected-cover-link{display:block;width:100%;height:100%;margin:0;padding:0;border:0;overflow:hidden}
+.blythe-cover-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,320px);gap:40px;align-items:center;}
+.blythe-cover-text{min-width:0;}
+.blythe-cover-image{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;}
+@media(max-width:768px){.blythe-cover-hero{grid-template-columns:1fr;gap:24px;padding:32px 24px 24px}.blythe-cover-image{max-width:320px;}}
+
+/* Collected category nameplates */
+.category-sign-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding:0 0 72px}
+.category-sign{display:flex;align-items:center;justify-content:center;text-align:center;min-height:150px;padding:24px;background:#f1efe9;border:1px solid var(--line);color:var(--text);text-decoration:none;transition:background .18s,border-color .18s}
+.category-sign span{font-size:clamp(20px,2.6vw,30px);font-weight:500;line-height:1.25}
+.category-sign:hover,.category-sign:focus-visible{border-color:var(--red);color:var(--red);background:#fff9f4}
+.category-sign:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.catalog-back{display:inline-block;color:var(--red);margin-top:16px;text-decoration:underline;text-underline-offset:5px}
+.collected-products .piece-card-image img{object-fit:contain;background:#efede9}
+.no-product-photo,.catalog-no-photo{width:100%;height:100%;display:grid;place-items:center;color:var(--text-light);font-size:14px;background:#efede9}
+.catalog-no-photo{aspect-ratio:1}.catalog-empty{padding:25px 0 70px;color:var(--text-light)}
+@media(max-width:768px){.category-sign-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-bottom:48px}.category-sign{min-height:110px;padding:14px}.category-sign span{font-size:20px}}
